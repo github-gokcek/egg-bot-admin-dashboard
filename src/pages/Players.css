@@ -1,0 +1,74 @@
+.players-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+.player-card {
+  padding: 24px;
+}
+
+.player-card-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.player-avatar-large {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--cyber-primary), var(--cyber-secondary));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: 700;
+  color: white;
+}
+
+.player-username {
+  font-size: 18px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 8px;
+}
+
+.player-leagues {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.league-tag {
+  padding: 4px 12px;
+  border-radius: 9999px;
+  background: var(--cyber-border);
+  color: var(--cyber-text);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.player-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  gap: 16px;
+}
+
+.player-stat-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.player-stat-item .stat-label {
+  font-size: 12px;
+  color: var(--cyber-text-muted);
+}
+
+.player-stat-item .stat-value {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--cyber-accent);
+}

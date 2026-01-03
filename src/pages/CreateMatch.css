@@ -1,0 +1,218 @@
+.create-match-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.back-link {
+  color: var(--cyber-text-muted);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.back-link:hover {
+  color: var(--cyber-accent);
+}
+
+.step-indicator {
+  color: var(--cyber-text-muted);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.progress-container {
+  height: 8px;
+  border-radius: 9999px;
+  overflow: hidden;
+  margin-bottom: 30px;
+  background: var(--cyber-border);
+  padding: 0;
+}
+
+.form-container {
+  padding: 40px;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.form-step {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.form-step h3 {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 700;
+  color: white;
+  font-family: 'Orbitron', sans-serif;
+  margin-bottom: 10px;
+}
+
+.button-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 16px;
+}
+
+.game-button, .mode-button {
+  padding: 32px 24px;
+  border-radius: 16px;
+  border: 2px solid var(--cyber-border);
+  background: var(--cyber-bg-card);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+}
+
+.game-button:hover, .mode-button:hover {
+  transform: translateY(-5px);
+  border-color: var(--cyber-primary);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4), 0 0 20px rgba(102, 126, 234, 0.2);
+}
+
+.game-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, var(--cyber-primary), var(--cyber-secondary));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+}
+
+.game-button.tft .game-icon {
+  background: linear-gradient(135deg, #f093fb, #f5576c);
+}
+
+.game-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: white;
+}
+
+.game-subtitle {
+  font-size: 14px;
+  color: var(--cyber-text-muted);
+}
+
+.mode-icon {
+  font-size: 48px;
+  margin-bottom: 8px;
+}
+
+.mode-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: white;
+  display: block;
+}
+
+.mode-subtitle {
+  font-size: 14px;
+  color: var(--cyber-text-muted);
+  display: block;
+}
+
+.mode-button.success:hover {
+  border-color: var(--cyber-success);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4), 0 0 20px rgba(0, 255, 136, 0.3);
+}
+
+.mode-button.danger:hover {
+  border-color: var(--cyber-danger);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4), 0 0 20px rgba(255, 71, 87, 0.3);
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.input-group label {
+  font-weight: 600;
+  color: var(--cyber-text);
+  font-size: 14px;
+}
+
+.input-group small {
+  font-size: 12px;
+  color: var(--cyber-text-muted);
+}
+
+.button-row {
+  display: flex;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.button-row button {
+  flex: 1;
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.back-button {
+  background: transparent;
+  border: 2px solid var(--cyber-border);
+  color: var(--cyber-text-muted);
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin: 0 auto;
+  display: block;
+}
+
+.back-button:hover {
+  color: white;
+  border-color: var(--cyber-primary);
+}
+
+@media (max-width: 768px) {
+  .form-container {
+    padding: 24px;
+  }
+
+  .button-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-step h3 {
+    font-size: 20px;
+  }
+}

@@ -1,0 +1,231 @@
+.leagues-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+.league-card {
+  padding: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.league-bar {
+  height: 4px;
+  width: 100%;
+}
+
+.league-bar.lol {
+  background: linear-gradient(90deg, var(--cyber-primary), var(--cyber-secondary));
+}
+
+.league-bar.tft {
+  background: linear-gradient(90deg, #f093fb, #f5576c);
+}
+
+.league-header {
+  padding: 24px 24px 16px;
+}
+
+.league-icon-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.league-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+}
+
+.league-icon.lol {
+  background: rgba(102, 126, 234, 0.2);
+}
+
+.league-icon.tft {
+  background: rgba(240, 147, 251, 0.2);
+}
+
+.league-name {
+  font-size: 18px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 4px;
+}
+
+.league-badge {
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 9999px;
+}
+
+.league-info {
+  padding: 0 24px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.league-stat {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--cyber-text-muted);
+  font-size: 14px;
+}
+
+.stat-icon {
+  font-size: 16px;
+}
+
+.league-delete {
+  margin: 0 24px 24px;
+  width: calc(100% - 48px);
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(4px);
+  z-index: 1000;
+  animation: fadeIn 0.2s;
+}
+
+.modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1001;
+  width: 90%;
+  max-width: 500px;
+  animation: slideUp 0.3s;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -40%);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px;
+  border-bottom: 1px solid var(--cyber-border);
+}
+
+.modal-header h2 {
+  font-size: 24px;
+  margin: 0;
+}
+
+.modal-close {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  border: none;
+  background: transparent;
+  color: var(--cyber-text-muted);
+  font-size: 24px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.modal-close:hover {
+  background: var(--cyber-border);
+  color: white;
+}
+
+.modal-body {
+  padding: 24px;
+}
+
+.game-select-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.game-select-btn {
+  padding: 20px 16px;
+  border-radius: 12px;
+  border: 2px solid var(--cyber-border);
+  background: transparent;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.game-select-btn:hover {
+  border-color: var(--cyber-primary);
+}
+
+.game-select-btn.active {
+  border-color: var(--cyber-primary);
+  background: rgba(102, 126, 234, 0.2);
+}
+
+.game-select-btn.tft:hover {
+  border-color: #f093fb;
+}
+
+.game-select-btn.tft.active {
+  border-color: #f093fb;
+  background: rgba(240, 147, 251, 0.2);
+}
+
+.game-select-icon {
+  font-size: 32px;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.modal-actions button {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-secondary {
+  background: transparent;
+  border: 2px solid var(--cyber-border);
+  color: white;
+}
+
+.btn-secondary:hover {
+  background: var(--cyber-border);
+}
+
+@media (max-width: 768px) {
+  .leagues-grid {
+    grid-template-columns: 1fr;
+  }
+}
